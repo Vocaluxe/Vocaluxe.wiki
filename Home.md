@@ -1,18 +1,23 @@
 <center><img src="https://github.com/Vocaluxe/Vocaluxe/blob/master/Output/Graphics/Logo.png?raw=true"></center>
 
-Vocaluxe is an open-source singalong game inspired by SingStar(tm) for Playstation(r) and UltraStar deluxe for PC/Mac. Sing along your favorite songs or compete against your friends and enemies and get to be the top player in the high score list! There are already a zillion song files out there, and in case your favorite song is not yet available, why don't you start creating it yourself and share it with the community?
+Vocaluxe is an open-source singalong game inspired by SingStar&trade; for Playstation&reg; and UltraStar deluxe for PC/Mac. Sing along your favorite songs or compete against your friends and enemies and get to be the top player in the high score list! There are already a zillion song files out there, and in case your favorite song is not yet available, why don't you start creating it yourself and share it with the community?
 
 But customization doesn't stop with your personal song collection. Vocaluxe allows extensive theming and skinning, player profiles and avatars, background music customization. As you see, the sky is the limit in making it *your* game.
 
+***
 # Downloads
 Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">Sourceforge</a>.
 
+***
 # Manual
 
+***
 # FAQ
 
+***
 # Tutorials
 
+***
 # Tools
 ### Song Creation
 * <img src="http://p.yusukekamiyamane.com/icons/search/fugue/icons/bean.png">&nbsp;<a href="http://sourceforge.net/projects/usc/" target="_blank">UltraStar Creator</a>.
@@ -20,10 +25,12 @@ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" targe
 ### Song Management
 * <img src="http://p.yusukekamiyamane.com/icons/search/fugue/icons/cup.png">&nbsp;<a href="http://sourceforge.net/projects/uman/" target="_blank">UltraStar Manager</a>.
 
+***
 # Links
 * Support Forum (mostly German, English welcome): <img src="http://ultra-star.de/favicon.ico" width="16" height="16">&nbsp;<a href="http://www.ultra-star.de" target="_blank">http://www.ultra-star.de</a>
 * Song-DataBase (USDB): <img src="http://usdb.animux.de/images/browser_icon.ico">&nbsp;<a href="http://usdb.animux.de/" target="_blank">http://usdb.animux.de/</a>
 
+***
 # Source Code
 * Git repository: <a href="https://github.com/Vocaluxe/Vocaluxe" target="_blank">https://github.com/Vocaluxe/Vocaluxe</a>
 * Vocaluxe on Sourceforge (binaries): <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">http://sourceforge.net/projects/vocaluxe/</a>
