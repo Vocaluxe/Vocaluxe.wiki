@@ -1,1 +1,1 @@
-Welcome to the Vocaluxe wiki!
+Welcome to the Vocaluxe wiki! The program and its functionality will be documented here.
