@@ -10,6 +10,10 @@ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" targe
 
 ***
 # Manual
+1. Prerequisites
+2. Installation
+3. Menu
+4. Commmand-line options
 
 ***
 # FAQ
@@ -32,5 +36,5 @@ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" targe
 
 ***
 # Source Code
-* Git repository: <a href="https://github.com/Vocaluxe/Vocaluxe" target="_blank">https://github.com/Vocaluxe/Vocaluxe</a>
-* Vocaluxe on Sourceforge (binaries): <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">http://sourceforge.net/projects/vocaluxe/</a>
+* Git repository: <img src="https://secure.gravatar.com/avatar/4203aa1ee1b95aa7494050a5321066ec?s=140&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-140.png" width="16" height="16">&nbsp;<a href="https://github.com/Vocaluxe/Vocaluxe" target="_blank">https://github.com/Vocaluxe/Vocaluxe</a>
+* Vocaluxe on Sourceforge (binaries): <img src="http://vdl120.sourceforge.net/sourceforge.png" width="16" height="16">&nbsp;<a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">http://sourceforge.net/projects/vocaluxe/</a>
