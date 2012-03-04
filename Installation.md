@@ -7,6 +7,8 @@ To install Vocaluxe:
 5. Add your song into the song folder or add your old folder into the configuration file.
 Example of Configuration file:
 `<!--SongFolder: SongFolder1, SongFolder2, SongFolder3, ...-->
+
  <SongFolder1>C:\Program Files (x86)\UltraStar Deluxe\songs\</SongFolder1>`
 6. You can now play launching the game from the icon on your desktop.
+
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
