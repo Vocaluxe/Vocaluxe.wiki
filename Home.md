@@ -12,8 +12,9 @@ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" targe
 # Manual
 1. Prerequisites
 2. Installation
-3. Menu
-4. Commmand-line options
+3. Command-line parameters
+4. Controls
+5. Menu
 
 ***
 # FAQ
