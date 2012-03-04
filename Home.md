@@ -13,7 +13,7 @@ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" targe
 1. Prerequisites
 2. Installation
 3. [Command-line parameters](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
-4. Controls
+4. [Controls](https://github.com/Vocaluxe/Vocaluxe/wiki/Controls)
 5. Menu
 
 ***
