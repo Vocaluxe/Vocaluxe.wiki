@@ -1,0 +1,30 @@
+### Auf allen Bildschirmen
+<img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> um sich durch die Menüs zu bewegen: Linke Maustaste: Auswählen/Verändern von Elementen, Rechte Maustaste: Zum vorherigen Bildschirm zurückkehren.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Left_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Down_T.png" height="24"> um sich durch das Menü zu bewegen.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> um etwas zu bestätigen.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Backspace_T.png" height="24"> um zum vorherigen Bildschirm zurückzukehren.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/computer_key_Alt_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> um einen Screenshot(Bildschirmfoto) zu machen. Die Screenshots werden im Ordner "Screenshots" gespeichert.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/computer_key_Alt_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> um zwischen Fenstermodus und Vollbild zu wechseln.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F1_T.png" height="24"> um in den Theme-Editor-Modus zu wechseln. Dieser Modus ist noch experimentell! In diesem Modus ist es möglich, Größe und Position der Elemente auf dem Bildschirm zu verändern. Änderungen können mit <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_S_T.png" height="24"> gespeichert werden.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Tab_T.png" height="24"> um die Hintergrundmusik zu steuern (nicht in allen Menüs verfügbar).
+
+### Songauswahl
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> um einen zufälligen Song zu wählen.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> oder <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> um die Song-Suche zu aktivieren oder zu deaktivieren.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> +<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> um alle Songs der gewählten Kategorie zu singen.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> um alle Songs nacheinander zu singen.
+
+[Zurück](https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite)
