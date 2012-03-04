@@ -1,5 +1,5 @@
 ### Any screen
-<img src="http://www.wpclipart.com/computer/mouse/wireless_optical_mouse_scroll_T.png" height="24"> to navigate through the screens: Left button: select/manipulate elements, Right button: go to previous screen.
+<img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> to navigate through the screens: Left button: select/manipulate elements, Right button: go to previous screen.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Left_T.png" height="24">
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24">
