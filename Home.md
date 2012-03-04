@@ -7,7 +7,7 @@ But customization doesn't stop with your personal song collection. Vocaluxe allo
 ***
 # Other Languages
 * <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil---Fran%C3%A7ais">Français/French</a>.
-* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite">Deutsch/German</a>
+* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite">Deutsch/German</a>.
 
 
 
