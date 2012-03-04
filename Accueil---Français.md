@@ -7,6 +7,7 @@ Mais la personnalisation ne s'arrete pas à votre simple collection de chanson! 
 ***
 # Autre langue
 * <a href="https://github.com/Vocaluxe/Vocaluxe/wiki" target="_blank">Anglais/English</a>.
+* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite">Allemand/Deutsch</a>.
 
 ***
 # Téléchargement
