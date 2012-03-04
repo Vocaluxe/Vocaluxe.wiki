@@ -31,3 +31,5 @@ Deprecated, see SongFolder [Path]. This alias is provided for convenience.
 
 ### Complete example:
 `Vocaluxe.exe -ConfigFile MyConfig.xml -ScoreFile C:\Vocaluxe\Highscores\MyHighscoreDB.sqlite -SongFolder D:\MySongCollection`
+
+[Back]()
