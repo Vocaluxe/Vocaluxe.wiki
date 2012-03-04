@@ -5,6 +5,12 @@ Vocaluxe is an open-source singalong game inspired by SingStar&trade; for Playst
 But customization doesn't stop with your personal song collection. Vocaluxe allows extensive theming and skinning, player profiles and avatars, background music customization. As you see, the sky is the limit in making it *your* game.
 
 ***
+# Other Languages
+* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil---Fran%C3%A7ais" target="_blank">Français/French</a>.
+
+
+
+***
 # Downloads
 Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">Sourceforge</a>.
 
