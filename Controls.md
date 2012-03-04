@@ -1,25 +1,28 @@
 ### Any screen
-[Mouse] to navigate through the screens: Left button: select/manipulate elements, Right button: go to previous screen.
+<img src="http://www.wpclipart.com/computer/mouse/wireless_optical_mouse_scroll_T.png" height="24"> to navigate through the screens: Left button: select/manipulate elements, Right button: go to previous screen.
 
-[Cursor] to navigate through the screens.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Left_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Down_T.png" height="24"> to navigate through the screens.
 
-[Enter] to confirm
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> to confirm
 
-[Escape] or [Back] to go to the previous screen.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Backspace_T.png" height="24"> to go to the previous screen.
 
-[ALT] + [P] to take a ScreenShot. Screenshots are saved in the directory "Screenshots".
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/computer_key_Alt_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> to take a ScreenShot. Screenshots are saved in the directory "Screenshots".
 
-[ALT] + [ENTER] to toggle full screen mode.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/computer_key_Alt_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> to toggle full screen mode.
 
-[SHIFT] + [F1] to toggle theme edit mode. The theme edit mode is experimental. It allows you to change the size and position of the element on the screens. You can save your changes with [S] before leaving the theme edit mode.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F1_T.png" height="24"> to toggle theme edit mode. The theme edit mode is experimental. It allows you to change the size and position of the element on the screens. You can save your changes with <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_S_T.png" height="24"> before leaving the theme edit mode.
 
-[TAB] to open the background music controls (not on all screens).
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Tab_T.png" height="24"> to open the background music controls (not on all screens).
 
 ### Songscreen
-[R] to select a random song
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> to select a random song
 
-[F3] or [CTRL]+[F] to open/close the song search menu
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> or http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> to open/close the song search menu
 
-[A] to sing all songs from a category
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs from a category
 
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
