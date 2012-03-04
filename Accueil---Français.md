@@ -18,7 +18,7 @@ Téléchargez Vocaluxe à partir de <a href="http://sourceforge.net/projects/voc
 1. [Prérequis (EN)](https://github.com/Vocaluxe/Vocaluxe/wiki/Prerequisites)
 2. [Installation (EN)](https://github.com/Vocaluxe/Vocaluxe/wiki/Installation)
 3. [paramètres en ligne de commande (EN)](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
-4. [Controles (EN)](https://github.com/Vocaluxe/Vocaluxe/wiki/Controls)
+4. [Controles](https://github.com/Vocaluxe/Vocaluxe/wiki/Controles)
 5. [Menu (EN)](https://github.com/Vocaluxe/Vocaluxe/wiki/Menu)
 
 ***
