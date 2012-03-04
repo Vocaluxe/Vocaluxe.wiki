@@ -17,11 +17,11 @@ Lade Vocaluxe von <a href="http://sourceforge.net/projects/vocaluxe/" target="_b
 
 ***
 # Bedienungsanleitung
-1. [Prerequisites](https://github.com/Vocaluxe/Vocaluxe/wiki/Prerequisites)
-2. [Installation](https://github.com/Vocaluxe/Vocaluxe/wiki/Installation)
-3. [Command-line parameters](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
+1. [Prerequisites (en)](https://github.com/Vocaluxe/Vocaluxe/wiki/Prerequisites)
+2. [Installation (en)](https://github.com/Vocaluxe/Vocaluxe/wiki/Installation)
+3. [Kommandozeilen-Parameter](https://github.com/Vocaluxe/Vocaluxe/wiki/Kommandozeilen-Parameter)
 4. [Steuerung](https://github.com/Vocaluxe/Vocaluxe/wiki/Steuerung)
-5. [Menu](https://github.com/Vocaluxe/Vocaluxe/wiki/Menu)
+5. [Menu (en)](https://github.com/Vocaluxe/Vocaluxe/wiki/Menu)
 
 ***
 # FAQ (Häufig gestellte Fragen)
