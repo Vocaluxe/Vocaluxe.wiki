@@ -5,6 +5,10 @@ Vocaluxe est un jeux de karaoké open source inspiré par  SingStar&trade; pour 
 Mais la personnalisation ne s'arrete pas à votre simple collection de chanson! Vocaluxe autorise à changer de thème, de skin, de profil de joueur, d'avatar, de musique de fond. Comme vous pouvez le voir, votre horizon est infini pour en faire *votre* jeu. 
 
 ***
+# Autre langue
+* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki" target="_blank">Anglais/English</a>.
+
+***
 # Téléchargement
 Téléchargez Vocaluxe à partir de <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">Sourceforge</a>.
 
