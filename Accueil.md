@@ -2,10 +2,10 @@
 
 Vocaluxe est un jeux de karaoké open source inspiré par  SingStar&trade; pour Playstation&reg; et UltraStar deluxe pour PC/Mac. chantez l'ensemble de vos chansons préférées ou affrontez vos amis ou ennemis! Et devenez la super Star de la liste des meilleurs scores! Il y a déjà des millions de fichier de chanson sur le web, et si, par hasard, votre chanson préférée n'est pas disponible, pourquoi ne la créeriez vous pas, pour ensuite la partager avec la communauté?
 
-Mais la personnalisation ne s'arrete pas à votre simple collection de chanson! Vocaluxe autorise à changer de thème, de skin, de profil de joueur, d'avatar, de musique de fond. Comme vous pouvez le voir, votre horizon est infini pour en faire *votre* jeu. 
+Mais la personnalisation ne s’arrête pas à votre simple collection de chanson! Vocaluxe autorise à changer de thème, de skin, de profil de joueur, d'avatar, de musique de fond. Comme vous pouvez le voir, votre horizon est infini pour en faire *votre* jeu. 
 
 ***
-# Autre langue
+# Autres langues
 * <a href="https://github.com/Vocaluxe/Vocaluxe/wiki" target="_blank">Anglais/English</a>.
 * <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite">Allemand/Deutsch</a>.
 
@@ -38,7 +38,7 @@ Téléchargez Vocaluxe à partir de <a href="http://sourceforge.net/projects/voc
 ***
 # Links
 * Forum de support (essentiellement en Allemand, Anglais bienvenue): <img src="http://ultra-star.de/favicon.ico" width="16" height="16">&nbsp;<a href="http://www.ultra-star.de" target="_blank">http://www.ultra-star.de</a>
-* Forumde support et chansons (Français): <img src="http://ultrastar.fr.free.fr/favicon.ico" width="16" height="16">&nbsp;<a href="http://ultrastar.fr.free.fr/" target="_blank">http://ultrastar.fr.free.fr/</a>
+* Forum de support et chansons (Français): <img src="http://ultrastar.fr.free.fr/favicon.ico" width="16" height="16">&nbsp;<a href="http://ultrastar.fr.free.fr/" target="_blank">http://ultrastar.fr.free.fr/</a>
 * Collection de chanson(USDB): <img src="http://usdb.animux.de/images/browser_icon.ico">&nbsp;<a href="http://usdb.animux.de/" target="_blank">http://usdb.animux.de/</a>
 
 ***
