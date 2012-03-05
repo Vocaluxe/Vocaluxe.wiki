@@ -6,7 +6,7 @@ Aber die Anpassungsmöglichkeiten hören nicht mit deiner persönlichen Song-Sam
 
 ***
 # Andere Sprachen
-* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil---Fran%C3%A7ais" target="_blank">Français/Französisch</a>.
+* <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil" target="_blank">Français/Französisch</a>.
 * <a href="https://github.com/Vocaluxe/Vocaluxe/wiki" target="_blank">English/Englisch</a>.
 
 
