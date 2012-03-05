@@ -1,6 +1,3 @@
-The following command-line parameters may be passed to the game when starting it through a shortcut
-or from the console:
-
 Durch die folgenden Kommandozeilen-Parameter kann das Spiel beim Starten via Verknüpfung oder aus der Konsole beeinflusst werden.
 
 ### ConfigFile [Pfad\Datei]:
