@@ -31,4 +31,4 @@ Siehe SongFolder [Path]. Dieser Parameter wurde zur besseren Kompabilität zwisc
 ### Komplettes Beispiel:
 `Vocaluxe.exe -ConfigFile MeineConfig.xml -ScoreFile C:\Vocaluxe\Highscores\MeineHighscoreDB.sqlite -SongFolder D:\MeineSongSammlung`
 
-[Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite)
+[Zurück](https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite)
