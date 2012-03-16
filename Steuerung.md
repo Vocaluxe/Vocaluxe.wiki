@@ -8,7 +8,7 @@
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> um etwas zu bestätigen.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Backspace_T.png" height="24"> um zum vorherigen Bildschirm zurückzukehren.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> oder <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Backspace_T.png" height="24"> um zum vorherigen Bildschirm zurückzukehren.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/computer_key_Alt_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> um einen Screenshot(Bildschirmfoto) zu machen. Die Screenshots werden im Ordner "Screenshots" gespeichert.
 
