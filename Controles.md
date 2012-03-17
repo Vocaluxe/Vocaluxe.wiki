@@ -27,4 +27,11 @@
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> pour chanter toutes les chansons.
 
+### Écran de chant
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> pour mettre la chanson en pause.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> pour quitter la chanson.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_T_T.png" height="24"> pour changer le type d'affichage du temps dans le chronomètre.
+
 [Retour](https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil---Fran%C3%A7ais)
