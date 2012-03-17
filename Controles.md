@@ -21,7 +21,7 @@
 ### Écran des chansons
 <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> pour sélectionner une chanson au hasard.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> ou <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> pour ouvrir/fermer le champde recherche des chansons.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> ou <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> pour ouvrir/fermer le champ de recherche des chansons.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> pour chanter toutes les chansons d'une catégorie.
 
