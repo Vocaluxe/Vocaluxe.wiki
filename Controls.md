@@ -6,7 +6,7 @@
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24">
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Down_T.png" height="24"> to navigate through the screens.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> to confirm
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> to confirm.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Backspace_T.png" height="24"> to go to the previous screen.
 
@@ -19,12 +19,19 @@
 <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Tab_T.png" height="24"> to open the background music controls (not on all screens).
 
 ### Songscreen
-<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> to select a random song
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> to select a random song.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> to open/close the song search menu
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> to open/close the song search menu.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs from a category
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs from a category.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs
+
+### Singscreen
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> to pause the Song.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> to escape the Song.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_T_T.png" height="24"> to change the format of the time in the timer.
 
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
