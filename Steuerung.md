@@ -27,4 +27,11 @@
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> um alle Songs nacheinander zu singen.
 
+### Singen
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> um den Song zu pausieren.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_Esc_T.png" height="24"> um den Song zu beenden
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_T_T.png" height="24"> um die Zeitangabe zu ändern (Aktuell, Verbleibend, Gesamt). Diese Angabe wird in der config.xml gespeichert.
+
 [Zurück](https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite)
