@@ -19,7 +19,7 @@
 <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Tab_T.png" height="24"> um die Hintergrundmusik zu steuern (nicht in allen Menüs verfügbar / erst ab Version 0.2).
 
 ### Songauswahl
-<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> um einen zufälligen Song zu wählen.
+<img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> Mittelklick oder <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> um einen zufälligen Song zu wählen.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> oder <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> um die Song-Suche zu aktivieren oder zu deaktivieren (STRG+F wird ab Version 0.2 abgeschaltet).
 
