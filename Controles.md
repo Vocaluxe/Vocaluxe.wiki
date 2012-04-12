@@ -19,7 +19,7 @@
 <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Tab_T.png" height="24"> pour ouvrir le contrôleur de musique en arrière plan(pas sur tous les écrans).
 
 ### Écran des chansons
-<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> pour sélectionner une chanson au hasard.
+<img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> Clic du milieu ou <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> pour sélectionner une chanson au hasard.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> ou <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> pour ouvrir/fermer le champ de recherche des chansons.
 
