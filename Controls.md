@@ -19,7 +19,7 @@
 <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Tab_T.png" height="24"> to open the background music controls (not on all screens).
 
 ### Songscreen
-<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> to select a random song.
+<img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> Middle click or <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_R_T.png" height="24"> to select a random song.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> to open/close the song search menu.
 
