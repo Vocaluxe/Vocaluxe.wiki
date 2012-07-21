@@ -27,11 +27,25 @@
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs
 
+### Nameselection
+
+Drag & Drop the profiles with <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> to select players.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/computer_key_1_End.png" height="24"> ... <img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/computer_key_6_Right.png" height="24"> to activate player-selection. Then use <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Left_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Down_T.png" height="24"> to select a profile and press <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> to confirm.
+
+Use <img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/computer_key_Minus.png" height="24"> and 
+<img src="http://www.wpclipart.com/computer/keyboard_keys/number_row/computer_key_num_row_Equals.png" height="24"> to change player-number.
+
 ### Singscreen
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> to pause the Song.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> to escape the Song.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_T_T.png" height="24"> to change the format of the time in the timer.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_I_T.png" height="24"> to change view of player information.
 
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
