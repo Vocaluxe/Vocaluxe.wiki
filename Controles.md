@@ -27,11 +27,24 @@
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> pour chanter toutes les chansons.
 
+### Sélection des joueurs
+
+Cliquez - Glissez les profils avec <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> afin de sélectionner les joueurs.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/computer_key_1_End.png" height="24"> ... <img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/computer_key_6_Right.png" height="24"> pour activer la sélection d'un joueur. Utilisez ensuite <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Left_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24">
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Down_T.png" height="24"> pour sélectionner un profil et appuyez sur <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Enter_T.png" height="24"> pour valider.
+
+Utilisez <img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/computer_key_Minus.png" height="24"> et <img src="http://www.wpclipart.com/computer/keyboard_keys/number_row/computer_key_num_row_Equals.png" height="24"> pour changer le nombre de joueur.
+
 ### Écran de chant
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_P_T.png" height="24"> pour mettre la chanson en pause.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_Esc_T.png" height="24"> pour quitter la chanson.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_T_T.png" height="24"> pour changer le type d'affichage du temps dans le chronomètre.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_I_T.png" height="24"> pour changer la vue des informations des joueurs.
 
 [Retour](https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil---Fran%C3%A7ais)
