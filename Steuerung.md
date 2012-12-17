@@ -41,7 +41,7 @@ Verwende Drag & Drop mit der <img src="http://www.wpclipart.com/computer/mouse/s
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> und <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Down_T.png" height="24"> um mit der Tastatur die Reihenfolge der Playlist-Songs zu verändern.
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/special_keys/computer_key_Delete.png" height="24"> um Song aus der Playlist zu löschen.
 
-## Nameselection
+## Profilauswahl
 
 Wende Drag & Drop auf die Profilbilder mit der <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> an, um Spieler auszuwählen. 
 
@@ -65,5 +65,13 @@ Benutze <img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/com
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_I_T.png" height="24"> um zwischen den Player-Information-Ansichten zu wechseln.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_W_T.png" height="24"> um die eingestellte Webcam zu aktivieren.
+
+## Punkte-Auswertung
+Sofern mehr als ein Song gesungen wurde:
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> und <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> oder <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-Rad, um die verschiedenen Ergebnisse anzuzeigen. Auf der letzten Seite wird die durchschnittliche Wertung gezeigt.
+
+## Highscore
+Sofern mehr als ein Song gesungen wurde:
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> und <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> oder <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-Rad, um die verschiedenen Highscores anzuzeigen.
 
 [Zurück](https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite)
