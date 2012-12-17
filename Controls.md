@@ -34,7 +34,7 @@ Double-click with <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs.
 
-### Opened Playlist:
+### OpenedpPlaylist:
 
 Use drag'n'drop with <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24"> to add songs to playlist, remove them from playlist, or change order.
 
@@ -66,5 +66,13 @@ Use <img src="http://www.wpclipart.com/computer/keyboard_keys/number_pad/compute
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_I_T.png" height="24"> to change view of player information.
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_W_T.png" height="24"> to activate configured webcam.
+
+## Scorescreen
+More than one song:
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> and <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-wheel, to show different scores. Go to last page, to see average-rating.
+
+## Highscore
+More than one song:
+<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> and <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-wheel, to show different highscores.
 
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
