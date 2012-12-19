@@ -73,4 +73,4 @@ Plus d'une chanson:
 Plus d'une chanson:
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> et <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> ou <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-roulette, pour afficher les différents meilleurs scores.
 
-[Retour](https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil---Fran%C3%A7ais)
+[Retour](https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil)
