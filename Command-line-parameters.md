@@ -17,6 +17,13 @@ Examples:<br>
 `Vocaluxe.exe -ScoreFile MyHighscoreDB.sqlite`<br>
 `Vocaluxe.exe -Scorefile C:\Vocaluxe\Highscores\MyHighscoreDB.sqlite`
 
+### PlaylistFolder [Path]:
+
+Use [Path] as playlist folder. The path needs to be an absolute path. Vocaluxe will load playlist from this path.
+
+Example:<br>
+`Vocaluxe.exe -PlaylistFolder D:\MyPlaylists`
+
 ### SongFolder [Path]:
 
 Use [Path] as song folder. The path has to exist and needs to be an absolute path. Note that any song folders set in the config file will be ignored. This parameter may be used multiple times to use different song folders.
@@ -30,6 +37,6 @@ Examples:<br>
 Deprecated, see SongFolder [Path]. This alias is provided for convenience.
 
 ### Complete example:
-`Vocaluxe.exe -ConfigFile MyConfig.xml -ScoreFile C:\Vocaluxe\Highscores\MyHighscoreDB.sqlite -SongFolder D:\MySongCollection`
+`Vocaluxe.exe -ConfigFile MyConfig.xml -ScoreFile C:\Vocaluxe\Highscores\MyHighscoreDB.sqlite -SongFolder D:\MySongCollection -PlaylistFolder D:\MyPlaylists`
 
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
