@@ -73,4 +73,11 @@ Plus d'une chanson:
 Plus d'une chanson:
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> et <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> ou <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-roulette, pour afficher les différents meilleurs scores.
 
+## Wiimote
+Appuyer sur B et baisser la Wiimote pour faire défiler l'écran vers le bas. 
+
+Appuyer sur B et monter la Wiimote pour faire défiler l'écran vers le haut.
+
+Appuyer sur B et bouger la Wiimote vers la gauche pour revenir en arrière.
+
 [Retour](https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil)
