@@ -80,6 +80,6 @@ Hold B and move down to scroll down
 
 Hold B and move up to scroll up
 
-Hold B and move to hte left to escape
+Hold B and move to the left to escape
 
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
