@@ -74,4 +74,11 @@ Sofern mehr als ein Song gesungen wurde:
 Sofern mehr als ein Song gesungen wurde:
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> und <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> oder <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-Rad, um die verschiedenen Highscores anzuzeigen.
 
+## Wiimote
+"B" gedrückt halten und nach unten bewegen um nach unten zu scrollen. 
+
+"B" gedrückt halten und nach oben bewegen um nach oben zu scrollen.
+
+"B" gedrückt halten und nach links bewegen um den Bildschirm zu verlassen.
+
 [Zurück](https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite)
