@@ -75,4 +75,11 @@ More than one song:
 More than one song:
 <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Right_T.png" height="24"> and <img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/arrow_keys/computer_key_Arrow_Up_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse_2_T.png" height="24">-wheel, to show different highscores.
 
+## Wiimote
+Hold B and move down to scroll down 
+
+Hold B and move up to scroll up
+
+Hold B and move to hte left to escape
+
 [Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
