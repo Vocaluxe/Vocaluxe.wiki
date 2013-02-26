@@ -41,6 +41,7 @@ Lade Vocaluxe von <a href="http://sourceforge.net/projects/vocaluxe/" target="_b
 # Links
 * Hilfe-Forum (Deutsch): <img src="http://ultra-star.de/favicon.ico" width="16" height="16">&nbsp;<a href="http://www.ultra-star.de" target="_blank">http://www.ultra-star.de</a>
 * Song-Sammlung (USDB): <img src="http://usdb.animux.de/images/browser_icon.ico">&nbsp;<a href="http://usdb.animux.de/" target="_blank">http://usdb.animux.de/</a>
+* Übersetzung: <a href="https://www.transifex.com/projects/p/vocaluxe/" target="_blank">https://www.transifex.com/projects/p/vocaluxe/</a>
 
 ***
 # Quellcode
