@@ -40,6 +40,7 @@ Téléchargez Vocaluxe à partir de <a href="http://sourceforge.net/projects/voc
 * Forum de support (essentiellement en Allemand, Anglais bienvenue): <img src="http://ultra-star.de/favicon.ico" width="16" height="16">&nbsp;<a href="http://www.ultra-star.de" target="_blank">http://www.ultra-star.de</a>
 * Forum de support et chansons (Français): <img src="http://ultrastar.fr.free.fr/favicon.ico" width="16" height="16">&nbsp;<a href="http://ultrastar.fr.free.fr/" target="_blank">http://ultrastar.fr.free.fr/</a>
 * Collection de chanson(USDB): <img src="http://usdb.animux.de/images/browser_icon.ico">&nbsp;<a href="http://usdb.animux.de/" target="_blank">http://usdb.animux.de/</a>
+* Traduction: <a href="https://www.transifex.com/projects/p/vocaluxe/" target="_blank">https://www.transifex.com/projects/p/vocaluxe/</a>
 
 ***
 # Code Source
