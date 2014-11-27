@@ -1,4 +1,4 @@
-#HowTo: Add new feature to the Vocaluxe server
+#HowTo: Add a new feature to the Vocaluxe server
 The Vocaluxe server uses [WCF](http://en.wikipedia.org/wiki/Windows_Communication_Foundation), so you can easly add new features to the server.
 
 **Note:** `WCF` uses the term `service` for a whole instance with a lot of `Contracts`.
