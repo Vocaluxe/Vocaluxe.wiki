@@ -1,4 +1,4 @@
-#Using services of the Vocaluxe server
+#Using features of the Vocaluxe server
 The server delivers data in [JSON format](http://en.wikipedia.org/wiki/JavaScript_Object_Notation) and receives data as request parameters or as `JSON` frame via `POST` (depends on the method).
 You can access the server with any application not only with the `Vocaluxe Remote Apps`.
 
@@ -15,13 +15,13 @@ After amount of time without any request the server will close your session and 
 ```
 -->
 ##Get/Send Data
-Now you can access the services provided by the server as long as you include the `session key` in the `session` field in your requests header:
+Now you can access the feature provided by the server as long as you include the `session key` in the `session` field in your requests header:
 ```
-[http/https]://[ServerUrl]:[ServerPort]/[serviceUri]
+[http/https]://[ServerUrl]:[ServerPort]/[featureUri]
 ```
-You can find all valid serviceUris in the `UriTemplate-Attribute` of the methodes in [ICWebservice.cs](https://github.com/Vocaluxe/Vocaluxe/blob/develop/ServerLib/ICWebservice.cs).
+You can find all valid featureUris in the `UriTemplate-Attribute` of the methodes in [ICWebservice.cs](https://github.com/Vocaluxe/Vocaluxe/blob/develop/ServerLib/ICWebservice.cs).
 
-List of some (not all) serviceUris
+List of some (not all) featureUris
 * `/getOwnProfileId` (returns the id of the own user)
 * `/getCurrentSongId` (returns the id of the current song)
 * `/getSong?songId=[songId]` (returns information about a song)
