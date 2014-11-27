@@ -2,6 +2,8 @@
 **The whole PlayerCommunication was/is just a test and many cases are untested!!!**
 **Handle with care ;-)**
 
+Here you can find my branch:
+[PlayerCommunication  code + demo in current song screen](https://github.com/lukeIam/Vocaluxe/tree/newPlayerComCurrentSongDemo)
 
 ##Server part
 1. Create a new entry in `EPlayerComunicationType` for your service.
