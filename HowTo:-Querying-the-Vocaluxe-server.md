@@ -2,6 +2,15 @@
 The server delivers data in [JSON format](http://en.wikipedia.org/wiki/JavaScript_Object_Notation) and receives data as request parameters or as `JSON` frame via `POST` (depends on the method).
 You can access the server with any application not only with the `Vocaluxe Remote Apps`.
 
+##Activate the server
+* Open the `Config.xml` file next to the `Vocaluxe.exe`
+* Search for the `ServerActive` setting and change it to `TR_CONFIG_ON`
+
+ ```xml
+<!--Server On/Off: TR_CONFIG_OFF, TR_CONFIG_ON-->
+<ServerActive>TR_CONFIG_ON</ServerActive>
+```
+
 ##Login
 To login and obtain a `session key` send the fowling request and the server will respond with a valid `session key`:
 ```
