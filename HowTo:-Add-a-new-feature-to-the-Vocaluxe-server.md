@@ -74,39 +74,3 @@ if (sessionKey == Guid.Empty)
 }
 //Do your work
 ```
-
-##Accessing data from Vocaluxe
-You might noticed that you can not access any of the classes in the `Vocaluxe` project (not `ServerLib`).
-This results from the project structure and has nothing to do with the webserver.
-(Interfaces and References can not solve the problem in this case, because some of the classes are static)
-But there is a workaround (if you find a better solution, please let us know):
-* Define a delegate for your function in `DataStructs.cs`. Example:
- 
- ```c#
-public delegate SProfileData GetProfileDataDelegate(int profileId, bool isReadonly);
-```
-* Create a property with the type of the new property in `CServer`
- 
- ```c#
-public static GetProfileDataDelegate GetProfileData { internal get; set; }
-```
-* Switch to `CVocaluxeServer` and:
-  * Create an other function which will do your work in the `Vocaluxe` context
-
-    ```c#
-private static SProfileData _GetProfileData(int profileId, bool isReadonly)
-        {         
-            return /* Get the profile */;
-        }
-```
-  * Set the new property in `CServer` to the new fuction in `CVocaluxeServer.Init()`
-
-    ```c#
-CServer.GetProfileData = _GetProfileData;
-```
-
-* Finally now you should be able to call your function in `CVocaluxeServer` over the created property in `CProfile`:
-
-    ```c#
-var profile = CServer.GetProfileData(profileId, isReadonly);
-```
