@@ -9,7 +9,7 @@
   
   ![url](https://cloud.githubusercontent.com/assets/5115160/4995708/bc5af234-69c2-11e4-91d1-112972f35f01.PNG)
 
-* Make sure [Visual Studio 2012/2013(?)](http://www.visualstudio.com/de-de/downloads/download-visual-studio-vs#d-community) is installed 
+* Make sure [Visual Studio 2012/2013/2015](https://www.visualstudio.com/de/downloads/) is installed 
 
 * Clone the repository and open it
 
