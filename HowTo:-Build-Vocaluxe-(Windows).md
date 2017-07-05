@@ -23,12 +23,11 @@
     * Click clone
     ![vsclone](https://cloud.githubusercontent.com/assets/5115160/4998350/de81ca76-69d7-11e4-983d-d2886aa9faa0.png)
 
- **Method B: Use commandline git client:**
+    **Method B: Use commandline git client:**
     * Make sure git is installed [git-scm](http://git-scm.com/)
     * Open a `git bash` (there should be a link in the start menu) 
     or a normal commandline if you have added git to the `PATH` variable
-    * Navigate to the folder where git should create the Vocaluxe project folder
-    
+    * Navigate to the folder where git should create the Vocaluxe project folder    
       ```
       cd [PathToYourFolder]
       ```
