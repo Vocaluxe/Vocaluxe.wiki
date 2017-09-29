@@ -32,6 +32,7 @@ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" targe
 * [HowTo: Querying the Vocaluxe server](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Querying-the-Vocaluxe-server)
 * [HowTo: Add a new feature to the Vocaluxe server](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Add-a-new-feature-to-the-Vocaluxe-server)
 * [HowTo: Use 'PlayerCommunication' (bidirectional server communication)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Use-'PlayerCommunication'-(bidirectional-server-communication))
+* [HowTo: Control Vocaluxe with Smartphone/Tablet](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Control-Vocaluxe-with-smartphone-tablet)
 
 ***
 # Tools
