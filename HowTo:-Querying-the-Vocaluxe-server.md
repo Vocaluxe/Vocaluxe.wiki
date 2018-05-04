@@ -1,8 +1,8 @@
-#Using features of the Vocaluxe server
+# Using features of the Vocaluxe server
 The server delivers data in [JSON format](http://en.wikipedia.org/wiki/JavaScript_Object_Notation) and receives data as request parameters or as `JSON` frame via `POST` (depends on the method).
 You can access the server with any application not only with the `Vocaluxe Remote Apps`.
 
-##Activate the server
+## Activate the server
 * Open the `Config.xml` file next to the `Vocaluxe.exe`
 * Search for the `ServerActive` setting and change it to `TR_CONFIG_ON`
 
@@ -11,19 +11,19 @@ You can access the server with any application not only with the `Vocaluxe Remot
 <ServerActive>TR_CONFIG_ON</ServerActive>
 ```
 
-##Login
+## Login
 To login and obtain a `session key` send the fowling request and the server will respond with a valid `session key`:
 ```
 [http/https]://[ServerUrl]:[ServerPort]/login?username=[username]&password=[password]
 ```
 <!---NOT IMPLEMENTED
-##Keeping the session open
+## Keeping the session open
 After amount of time without any request the server will close your session and will invalidate your `session key`. If you wand to keep the session active without other queries, you may want to request your `ownProfileId` (it's a small request):
 ```
 [http/https]://[ServerUrl]:[ServerPort]/getOwnProfileId
 ```
 -->
-##Get/Send Data
+## Get/Send Data
 Now you can access the feature provided by the server as long as you include the `session key` in the `session` field in your requests header:
 ```
 [http/https]://[ServerUrl]:[ServerPort]/[featureUri]
@@ -38,7 +38,7 @@ List of some (not all) featureUris
 * `/getPlaylist?id=[playlistId]` (returns information about a playlist)
 * `/addSongToPlaylist?songId=[songId]&playlistId=[playlistId]&duplicates=[allowDuplicates]` (Adds a song to a playlist)
 
-###Playing around
+### Playing around
 To easily test a request or just to try out the server's capabilities you can just type your request in address bar of a browser:
 
 [http://127.0.0.1:3000/getCurrentSongId](http://127.0.0.1:3000/getCurrentSongId)
@@ -50,7 +50,7 @@ Example request:
 ![getcurrentsongid](https://cloud.githubusercontent.com/assets/5115160/5222192/d3e38ef6-768e-11e4-9c85-d40ec30c22b1.png)
 ![getsong](https://cloud.githubusercontent.com/assets/5115160/5222191/d3e1ebd2-768e-11e4-98f4-d13aa6a038d7.png)
 
-##User Roles and Rights
+## User Roles and Rights
 The server uses a small role based right system.
 All roles are additive, so they can be combined freely.
 The roles are (see [EUserRoles.cs](https://github.com/Vocaluxe/Vocaluxe/blob/develop/ServerLib/UserRoles.cs)):
@@ -69,6 +69,6 @@ All other roles can be set by an user with the role `TR_USERROLE_ADMIN` using:
 ```
 (Automatically removes all other roles from the user)
 
-##Limitation 
+## Limitation 
 One user can only have one session at the same time.
 When a new session is created the old session is invalidated.
