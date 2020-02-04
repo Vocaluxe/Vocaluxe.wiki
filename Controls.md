@@ -30,9 +30,24 @@ Double-click with <img src="http://www.wpclipart.com/computer/mouse/scroll_mouse
 
 <img src="http://www.wpclipart.com/computer/keyboard_keys/function_key_row/computer_key_F3_T.png" height="24"> or <img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_F_T.png" height="24"> to open/close the song search menu.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/smaller_keys/large_keys/computer_key_Shift_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs from a category.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_V_T.png" height="24"> to sing all displayed songs / from a category.
 
-<img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs.
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_A_T.png" height="24"> to sing all songs.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_T_T.png" height="24"> to toggle category / tabs view.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_H_T.png" height="24"> to show the highscore of the selected song.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="http://www.wpclipart.com/computer/keyboard_keys/letters/computer_key_L_T.png" height="24"> to filter the song list to the current displayed playlist. Press again to remove this filter.
+
+<img src="https://wpclipart.com/computer/keyboard_keys/special_keys/computer_key_Page_Up.png" height="24"> or <img src="https://wpclipart.com/computer/keyboard_keys/special_keys/computer_key_Page_Down.png" height="24"> to scroll one page up/down.
+
+<img src="https://wpclipart.com/computer/keyboard_keys/special_keys/computer_key_Home.png" height="24"> or <img src="https://wpclipart.com/computer/keyboard_keys/special_keys/computer_key_End.png" height="24"> to select first or last song.
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="https://wpclipart.com/computer/keyboard_keys/number_row/computer_key_num_row_1.png" height="24">..<img src="https://wpclipart.com/computer/keyboard_keys/number_row/computer_key_num_row_0.png" height="24">
+to change the song sorting (just changed for runtime, not saved!), in order from keys 1 to 0:<br>folder, artist, artist by letter, title by letter, edition, genre, language, year, decade, date added
+
+<img src="http://www.wpclipart.com/computer/keyboard_keys/computer_key_Ctrl_T.png" height="24"> + <img src="https://wpclipart.com/computer/keyboard_keys/special_keys/computer_key_Page_Up.png" height="24"> or <img src="https://wpclipart.com/computer/keyboard_keys/special_keys/computer_key_Page_Down.png" height="24"> to go inside next or previous category while being in a category
 
 ### OpenedpPlaylist:
 
