@@ -8,8 +8,6 @@ But customization doesn't stop with your personal song collection. Vocaluxe allo
 
 As you see, the sky is the limit in making it *your* game.
 
-View this documentation in 🇫🇷 <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Accueil">Français/French</a>. 🇩🇪 <a href="https://github.com/Vocaluxe/Vocaluxe/wiki/Startseite">Deutsch/German</a>.
-
 # Downloads
 ⬇️ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">Sourceforge</a>.
 
