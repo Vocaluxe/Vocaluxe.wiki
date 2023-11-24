@@ -1,0 +1,18 @@
+## For Players (EN)
+* 🚩 [Start](https://github.com/Vocaluxe/Vocaluxe/wiki)
+* 💿 [Installation](https://github.com/Vocaluxe/Vocaluxe/wiki/Installation)
+* 💻 [Prerequisites](https://github.com/Vocaluxe/Vocaluxe/wiki/Prerequisites)
+* 🎮 [Controls](https://github.com/Vocaluxe/Vocaluxe/wiki/Controls)
+* 📱 [Activate Smartphone Control](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Control-Vocaluxe-with-smartphone-tablet)
+
+## For Players (FR)
+* 🎮 [Controles](https://github.com/Vocaluxe/Vocaluxe/wiki/Controles)
+
+## For Players (DE)
+* 🎮 [Steuerung](https://github.com/Vocaluxe/Vocaluxe/wiki/Steuerung)
+
+## For Developers
+* ⌨️ [Command Line Parameters](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
+* 🔧 [Build Vocaluxe (Windows)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Windows))
+* 🌐 [Vocaluxe Server Features](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Querying-the-Vocaluxe-server)
+* ➕ [Add Features to Server](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Add-a-new-feature-to-the-Vocaluxe-server)
