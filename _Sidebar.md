@@ -16,3 +16,4 @@
 * 🔧 [Build Vocaluxe (Windows)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Windows))
 * 🌐 [Vocaluxe Server Features](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Querying-the-Vocaluxe-server)
 * ➕ [Add Features to Server](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Add-a-new-feature-to-the-Vocaluxe-server)
+* 🎨 [Customize Vocaluxe](https://github.com/Vocaluxe/Vocaluxe/wiki/How-to-customize-Vocaluxe)
