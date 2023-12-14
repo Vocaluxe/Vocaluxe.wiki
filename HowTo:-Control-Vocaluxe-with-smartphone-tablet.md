@@ -1,3 +1,7 @@
+# Control Vocaluxe with smartphone or tablet
+This is the smartphone control for vocaluxe. You can easily open it in many common web browser apps. But you have to do three little steps first to get it running.
+![vocaluxe-smartphone-control](https://github.com/Vocaluxe/Vocaluxe/assets/63517874/f7be31e4-28c2-4245-8f12-da9ec99eb1db)
+
 # Step 1: Enable Server
 
 1. Open your config.xml (next to Vocaluxe.exe, if you used our installer-version, it's in Documents/Vocaluxe)
@@ -28,3 +32,4 @@ Start you 2nd device like smartphone or tablet that needs to be in the same netw
 
 # What's not possible (yet)?
 You can't create game rounds or add songs for singing... But this is a task we would really like to do, so: It will be there in the future.
+
