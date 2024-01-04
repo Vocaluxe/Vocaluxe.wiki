@@ -1,0 +1,101 @@
+in progress
+
+## VOCALUXE Team (2011-today)
+
+### 📊 Production
+#### Project Leader
+* Florian Ostertag ("Flokeup") (2013-today)
+* Alexander Eckhart ("brunzel") (2011-2015)
+
+#### Project Management
+* Marwin89 (2023-today)
+
+### 🎲 Design
+#### Design Director
+#### Original Concept/Idea
+* Alexander Eckhart ("brunzel") (2011-2015)
+#### Game Play Design
+#### Party Mode Design
+* Alexander Eckhart ("brunzel") (2011-2015)
+* Florian Ostertag ("Flokeup") (2013-today)
+
+### 💻 Programming/Engineering
+
+#### Technical Director
+* Alexander Eckhart ("brunzel") (2011-2015)
+
+#### Software Engineer
+* Florian Ostertag ("Flokeup") (2013-today)
+* LukeIam (2013-2019)
+* Alexander Eckhart ("brunzel") (2011-2015)
+* Alexander Grund ("Flamefire") (2013-2015)
+
+#### Programmer
+* Stefan1200 (2020-2022)
+* Stephan Sundermann (2012-2014)
+* GaryCXJk (2020-2021)
+* Damien Laguerre (2024-today)
+
+#### QA Programmer
+
+### 🎨🎵  Art/Graphics
+
+#### Art Director
+
+#### UI Artist/Graphics
+* Marwin89 (2023-today)
+* Jiiniasu (2016-2020)
+
+#### Menu/HUD Graphics
+
+#### Visuals
+
+#### Interface
+
+#### Animator
+
+#### Illustrations
+
+#### Sound/Audio/Music Design
+* Marwin89 (2023-today)
+
+#### Audio Producer
+
+### ✅ QA Team
+#### QA Manager
+#### Testers
+#### Localization Testing
+
+### ⚙️ Technology
+#### Website Developer
+#### Webmaster
+#### Tools
+
+## Open Music Games Team (2023-today)
+
+### 🌍 Localization
+#### Localization
+#### Localization Supervisor
+#### Translation
+
+### 📣 Marketing
+#### Non-profit Marketing
+#### Advertising
+#### Brand Management
+
+### 🤝 Public Relations
+#### Public Relations
+#### Press Relations
+#### Community Manager
+#### Social Media Manager
+
+### 💡 Creative Services
+#### Manual writing
+#### Documentation
+#### Editor
+#### Promotional Art
+
+### ❔ Customer/Technical Support
+
+### ❤️ Human Ressources
+
