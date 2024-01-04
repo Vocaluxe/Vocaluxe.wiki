@@ -73,12 +73,12 @@ There are two teams contributing. The Vocaluxe core team for game developement a
 #### Webmaster
 #### Tools
 
-## Open Music Games Team (2023-today)
-
 ### 🌍 Localization
 #### Localization
 #### Localization Supervisor
 #### Translation
+
+## Open Music Games Team (2023-today)
 
 ### 📣 Marketing
 #### Non-profit Marketing
