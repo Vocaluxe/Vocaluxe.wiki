@@ -1,15 +1,15 @@
-<center><img src="https://github.com/Vocaluxe/Vocaluxe/blob/master/Output/Graphics/Logo.png?raw=true"></center>
+![Logo](https://github.com/Vocaluxe/Vocaluxe/assets/63517874/e44667ba-58fa-4b94-ab12-626dfdb6aa59)
 
-Vocaluxe is an **open-source singalong game** inspired by SingStar&trade; for Playstation&reg; and UltraStar deluxe for PC/Mac.
+Vocaluxe is an **open-source singalong game** for PC inspired by SingStar&trade; for Playstation&reg; and UltraStar deluxe.
 
 Sing along your favorite songs or compete against your friends and enemies and get to be the top player in the high score list! There are already a **zillion song files** out there, and in case your favorite song is not yet available, why don't you start creating it yourself and share it with the community?
 
-But customization doesn't stop with your personal song collection. Vocaluxe allows extensive **theming and skinning, player profiles and avatars, background music** customization.
+But customization doesn't stop with your personal song collection. Vocaluxe allows extensive **theming and skinning or player profiles and avatars**.
 
-As you see, the sky is the limit in making it *your* game.
+As you can see, the sky is the limit. Make it *your* game!
 
 # Downloads
-⬇️ Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">Sourceforge</a>.
+⬇️ <a href="https://github.com/Vocaluxe/Vocaluxe/releases" target="_blank">Download Vocaluxe from GitHub</a>
 
 # Manual
 1. [Prerequisites](https://github.com/Vocaluxe/Vocaluxe/wiki/Prerequisites)
@@ -41,6 +41,7 @@ As you see, the sky is the limit in making it *your* game.
 * 🎉 [Offical Community for Vocaluxe, UltraStar Play and Performous](https://discord.gg/tNEXZw2QJX) (On Discord)
 * ❤️ [www.open-music-games.org](https://www.open-music-games.org/) (the offical umbrella brand for Vocaluxe & Co.)
 * 🎵 [USDB.animux.de](http://usdb.animux.de/) (Song-DataBase, only txt files, bear copyright law in mind)
+* 🎞️ [youtube.com/@OpenMusicGamesOfficial](https://www.youtube.com/@OpenMusicGamesOfficial) (Shared channel for all singing games - trailers, video tutorials and more) _in progess_
 
 # Source Code
 * Git repository: <a href="https://github.com/Vocaluxe/Vocaluxe" target="_blank">https://github.com/Vocaluxe/Vocaluxe</a>
