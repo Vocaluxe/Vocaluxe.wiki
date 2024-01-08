@@ -1,4 +1,4 @@
-To play to the game, you must have
+To play the game, you must have
 * a computer (under windows or Linux)
 * at least one microphone
 * and at least one or two [songs](https://www.vocaluxe.org/#songs)
