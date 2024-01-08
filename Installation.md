@@ -14,5 +14,8 @@
 * We recommend the latest official release (stable) v0.4.1 from March 3th 2020. 
 * We recommend having a shared song folder outside the games folder cause every ultrastar-like game use the same song files and you might wanna change games sometimes. 
 * We plan to have a better installer wizards or automatic update routine in future to make everything easier.
+* To play you may also need:
+[Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) 2010
+and [Microsoft DirectX End-User Runtime](https://www.microsoft.com/en-gb/download/details.aspx?id=35)
 
 ### ⬅️ [Go back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
