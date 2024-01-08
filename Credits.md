@@ -1,8 +1,7 @@
-Here we wanna **thank all the people that made Vocaluxe possible** in the last 12 years up till now. 
+## 12 Years Vocaluxe! Thx!
+Here we wanna **thank and list all the people that made Vocaluxe possible** in the last 12 years up till now.
 
-Please mind that this overview is still in progress. There are many vacancies cause the tasks weren't done yet. Some jobs were done by the same persons. Project leaders or managers maintain the credits reguarly. 
-
-There are two teams contributing. The Vocaluxe core team for game developement and since 2024 the Open Music Games team, that does all the work around the game like press relations etc.
+Big ups for your time and open source spirit! Keep contributing or re-join and make the world sing!
 
 ## VOCALUXE Team (2011-today)
 
@@ -101,5 +100,16 @@ There are two teams contributing. The Vocaluxe core team for game developement a
 
 ### ❔ Customer/Technical Support
 
-### ❤️ Human Ressources
+### 💪🏻 Human Ressources
 
+## Donation & Sponsoring
+
+Dear players show the teams your love and [become a sponsor](https://www.open-music-games.org/community/be-part-of-us#become-a-sponsor) ❤️ This helps boosting the developement and maintainence. It's just two clicks. Even small bucks can do a lot.
+
+## Hints
+
+Please mind that this overview is still in progress. There are many vacancies cause the tasks weren't done yet. Some jobs were done by the same persons.
+
+Project leaders or managers maintain the credits reguarly. Please talk with them if you want to add something.
+
+There are two teams contributing. The Vocaluxe core team for game developement and since 2024 the Open Music Games team, that does all the work around the game like press relations etc.
