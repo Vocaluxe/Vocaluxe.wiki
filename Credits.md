@@ -6,6 +6,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 ## VOCALUXE Team (2011-today)
 
 ### 📊 Production
+
 #### Project Leader
 * Florian Ostertag ("Flokeup") (2013-today)
 * Alexander Eckhart ("brunzel") (2011-2015)
@@ -13,6 +14,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### Project Management
 * Marwin89 (2023-today)
 
+***
 ### 🎲 Design
 #### Design Director
 #### Original Concept/Idea
@@ -22,6 +24,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 * Alexander Eckhart ("brunzel") (2011-2015)
 * Florian Ostertag ("Flokeup") (2013-today)
 
+***
 ### 💻 Programming/Engineering
 
 #### Technical Director
@@ -41,6 +44,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 
 #### QA Programmer
 
+***
 ### 🎨🎵  Art/Graphics
 
 #### Art Director
@@ -64,16 +68,19 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 
 #### Audio Producer
 
+***
 ### ✅ QA Team
 #### QA Manager
 #### Testers
 #### Localization Testing
 
+***
 ### ⚙️ Technology
 #### Website Developer
 #### Webmaster
 #### Tools
 
+***
 ### 🌍 Localization
 #### Localization
 #### Localization Supervisor
@@ -86,21 +93,28 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### Advertising
 #### Brand Management
 
+***
 ### 🤝 Public Relations
 #### Public Relations
 #### Press Relations
 #### Community Manager
 #### Social Media Manager
 
+***
 ### 💡 Creative Services
 #### Manual writing
 #### Documentation
 #### Editor
 #### Promotional Art
 
+***
 ### ❔ Customer/Technical Support
+Stefan1200
+...
 
+***
 ### 💪🏻 Human Ressources
+in progress
 
 ## Donation & Sponsoring
 
