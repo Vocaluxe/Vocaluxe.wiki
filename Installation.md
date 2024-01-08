@@ -1,3 +1,6 @@
+## 💻 Prerequisites
+Before installing please check if your computer (desktop, notebook etc.) fullfill [minimum requirements](https://github.com/Vocaluxe/Vocaluxe/wiki/Prerequisites).
+
 ## ⚙️ How to install Vocaluxe on Windows PC
 
 1. ⬇️ Download Vocaluxe from <a href="https://www.vocaluxe.org/#download" target="_blank">GitHub (linked on Vocaluxe Homepage)</a>.
