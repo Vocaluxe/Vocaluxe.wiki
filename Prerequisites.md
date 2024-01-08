@@ -25,7 +25,8 @@ To play the game, you must have
 * [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) 2010
 * [Microsoft DirectX End-User Runtime](https://www.microsoft.com/en-gb/download/details.aspx?id=35)
 
-We recommend playing only official releases (unless you're a developer that whats to contribute).
+#### Hints
+> ℹ️ We recommend playing only official releases (unless you're a developer that whats to contribute).
 
 
 > ℹ️ We didn't tested Vocaluxe for windows 11 yet but we ensure to support it in future.
