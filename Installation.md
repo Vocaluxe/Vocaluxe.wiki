@@ -11,8 +11,8 @@
 
 
 ### Hints
-* We recommend the `latest official release (stable)` v0.4.1 from March 3th 2020. 
-* We recommend `having a shared song folder outside the games folder` cause every ultrastar-like game use the same song files and you might wanna change games sometimes. 
-* We plan to have a better installer wizards or `automatic update routine in future` to make everything easier.
+* We recommend the latest official release (stable) v0.4.1 from March 3th 2020. 
+* We recommend having a shared song folder outside the games folder cause every ultrastar-like game use the same song files and you might wanna change games sometimes. 
+* We plan to have a better installer wizards or automatic update routine in future to make everything easier.
 
 ### ⬅️ [Go back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
