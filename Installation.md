@@ -1,11 +1,18 @@
-To install Vocaluxe:
+### How to install Vocaluxe on Windows PC
 
-1. Download Vocaluxe from <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">Sourceforge</a>.
-2. Unrar the compressed file
-3. Copy the _Vocaluxe v0.1.0 Beta (00XX)_ folder into _C:\Program Files_ directory or _C:\Program Files (x86)_ if you have a Windows 64x version
-4. Enter into the folder and find the Vocaluxe.exe file (with a V icon). Click right on it and _Send to > Desktop_
-5. Add your song into the song folder or add your old folder into the configuration file.<br>Example of Configuration file: <br>`<!--SongFolder: SongFolder1, SongFolder2, SongFolder3, ...-->` <br> `<SongFolder1>C:\Program Files (x86)\UltraStar Deluxe\songs\</SongFolder1>`
+1. ⬇️ Download Vocaluxe from <a href="https://www.vocaluxe.org/#download" target="_blank">GitHub (linked on Vocaluxe Homepage)</a>.
 
-6. You can now play launching the game from the icon on your desktop.
+2. 📦 Unrar the compressed file
+3. 📋 Copy the `Vocaluxe v0.4.1 folder` into `C:\Program Files` directory or `C:\Program Files (x86)` if you have a Windows 64x version
+4. 📂 Enter into the folder and find the `Vocaluxe.exe` file (with a V icon). Click right on it and `Send to > Desktop` or `add to taskbar`
+5. 🎵 Add your songs into the song folder or add your current UltraStar Deluxe song folder into the `configuration file`.<br>Example of Configuration file: <br>`<!--SongFolder: SongFolder1, SongFolder2, SongFolder3, ...-->` <br> `<SongFolder1>C:\Program Files (x86)\UltraStar Deluxe\songs\</SongFolder1>`
 
-[Back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
+6. 🚀 You can now play launching the game from the icon on your desktop. Have fun!
+
+
+### Hints
+* We recommend the `latest official release (stable)` v0.4.1 from March 3th 2020. 
+* We recommend `having a shared song folder outside the games folder` cause every ultrastar-like game use the same song files and you might wanna change games sometimes. 
+* We plan to have a better installer wizards or `automatic update routine in future` to make everything easier.
+
+### ⬅️ [Go back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
