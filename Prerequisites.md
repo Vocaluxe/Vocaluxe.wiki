@@ -5,7 +5,7 @@
 
 ## Vocaluxe work on the following operating systems:
 ![windows-80x80](https://github.com/Vocaluxe/Vocaluxe/assets/63517874/ccf4006f-955e-4708-bf76-921471f2c74e)
-* Windows Vista, Windows 7, Windows 8, Windows 8.1 and Windows 10 with .NET 4.0
+* Windows Vista, Windows 7, Windows 8, Windows 8.1, Windows 10 and Windows 11 with .NET 4.0
 * Linux (no official support, you have to compile your own build)
 
 ## The minimum configuration is:
