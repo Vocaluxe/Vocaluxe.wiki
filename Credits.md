@@ -8,8 +8,8 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 ### 📊 Production
 
 #### Project Leader
-* Florian Ostertag ("Flokeup") (2013-today)
-* Alexander Eckhart ("brunzel") (2011-2015)
+* Florian Ostertag (2013-today)
+* Alexander Eckhart (2011-2015)
 
 #### Project Management
 * Marwin89 (2023-today)
@@ -18,23 +18,23 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 ### 🎲 Design
 #### Design Director
 #### Original Concept/Idea
-* Alexander Eckhart ("brunzel") (2011-2015)
+* Alexander Eckhart (2011-2015)
 #### Game Play Design
 #### Party Mode Design
-* Alexander Eckhart ("brunzel") (2011-2015)
-* Florian Ostertag ("Flokeup") (2013-today)
+* Alexander Eckhart (2011-2015)
+* Florian Ostertag (2013-today)
 
 ***
 ### 💻 Programming/Engineering
 
 #### Technical Director
-* Alexander Eckhart ("brunzel") (2011-2015)
+* Alexander Eckhart (2011-2015)
 
 #### Software Engineer
-* Florian Ostertag ("Flokeup") (2013-today)
+* Florian Ostertag (2013-today)
 * LukeIam (2013-2019)
-* Alexander Eckhart ("brunzel") (2011-2015)
-* Alexander Grund ("Flamefire") (2013-2015)
+* Alexander Eckhart (2011-2015)
+* Alexander Grund (2013-2015)
 
 #### Programmer
 * Stefan1200 (2020-2022)
@@ -116,11 +116,11 @@ Stefan1200
 ### 💪🏻 Human Ressources
 in progress
 
-## Donation & Sponsoring
+## ❤️ Donation & Sponsoring
 
-Dear players show the teams your love and [become a sponsor](https://www.open-music-games.org/community/be-part-of-us#become-a-sponsor) ❤️ This helps boosting the developement and maintainence. It's just two clicks. Even small bucks can do a lot.
+Dear players show the teams your love and [become a sponsor](https://www.open-music-games.org/community/be-part-of-us#become-a-sponsor). This helps boosting the developement and maintainence. It's just two clicks. Even small bucks can do a lot.
 
-## Hints
+## ℹ️ Hints
 
 Please mind that this overview is still in progress. There are many vacancies cause the tasks weren't done yet. Some jobs were done by the same persons.
 
