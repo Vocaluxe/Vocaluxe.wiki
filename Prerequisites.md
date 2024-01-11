@@ -21,7 +21,6 @@
 
 ## ℹ️ Hints
 * We recommend playing only official releases instead of nightly builds (unless you're a developer that wants to contribute).
-* We didn't tested Vocaluxe for windows 11 yet but we ensure to support it in future.
 * If our team has enough developers we wanna support MacOS and Linux. It's just a question of capacity.
 
 ### ⬅️ [Go back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
