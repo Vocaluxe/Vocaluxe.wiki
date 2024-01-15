@@ -6,7 +6,7 @@
 ## Vocaluxe work on the following operating systems:
 ![windows-80x80](https://github.com/Vocaluxe/Vocaluxe/assets/63517874/ccf4006f-955e-4708-bf76-921471f2c74e)
 * Windows Vista, Windows 7, Windows 8, Windows 8.1, Windows 10 and Windows 11 with .NET 4.0
-* Linux (no official support, you have to compile your own build)
+* Linux (no official support, you have to [compile your own build](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Linux)))
 
 ## The minimum configuration is:
 
@@ -20,7 +20,6 @@
 * [Microsoft Visual C++ Redistributable 2015-2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022) ⬇️  and not 2010
 
 ## ℹ️ Hints
-* We recommend playing only official releases instead of nightly builds (unless you're a developer that wants to contribute).
 * If our team has enough developers we wanna support MacOS and Linux. It's just a question of capacity.
 
 ### ⬅️ [Go back](https://github.com/Vocaluxe/Vocaluxe/wiki/Home)
