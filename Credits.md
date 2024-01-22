@@ -12,7 +12,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 * Alexander Eckhart (2011-2015)
 
 #### Project Management
-* Marwin89 (2023-today)
+* [Marwin](https://github.com/marwin89) (2023-today)
 
 ***
 ### 🎲 Design
@@ -35,6 +35,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 * LukeIam (2013-2019)
 * Alexander Eckhart (2011-2015)
 * Alexander Grund (2013-2015)
+* Darkice
 
 #### Programmer
 * Stefan1200 (2020-2022)
@@ -50,8 +51,11 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### Art Director
 
 #### UI Artist/Graphics
-* Marwin89 (2023-today)
+* [Marwin](https://github.com/marwin89) (2023-today)
 * Jiiniasu (2016-2020)
+* Markus Bohning (2012)
+* Mesand (2012)
+* Babene03 (2012)
 
 #### Menu/HUD Graphics
 
@@ -64,9 +68,10 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### Illustrations
 
 #### Sound/Audio/Music Design
-* Marwin89 (2023-today)
+* [Marwin](https://github.com/marwin89) (2023-today)
 
 #### Audio Producer
+* Ivymusic
 
 ***
 ### ✅ QA Team
@@ -85,6 +90,16 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### Localization
 #### Localization Supervisor
 #### Translation
+- Asturian: Puxarra
+- Czech: fri
+- Dutch: thijsblaauw, DeMarin
+- French: pinky007, javafrog
+- Hungarian: warez, skyli
+- Italian: giuseppep, LFactory, yogotosleepnow 
+- Portuguese: 2borG, xventil 
+- Spanish: Pantero03, RubenDjOn, TeLiX, karv
+- Swedish: u28151, Jiiniasu
+- Turkish: spirax, Swertyy 
 
 ## Open Music Games Team (2023-today)
 
