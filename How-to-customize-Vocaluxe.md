@@ -1,6 +1,4 @@
-Written by [Skandon](https://www.reddit.com/user/Skandon/) feel free to update.
-
-This is a Tutorial on how to customize Vocaluxe and make it look better. If you have any additional suggestions feel free to leave a comment. An XML Editor like XML Notepad is helpful for navigating the files but not necessary.
+Here you learn how to customize Vocaluxe. An XML Editor like XML Notepad is helpful for navigating the files but not necessary.
 
 ## Config.xml 🔧 
 
@@ -76,15 +74,16 @@ Inside of your theme folder you can find another folder called "Screens". Inside
 * **PopupScreenServerQR.xml** - The pop up window when displaying the qr code for your song list
 * **PopupScreenVolumeControl.xml** - The pop up screen when changing volume
 * **ScreenHighscore.xml** - The Highscore Screen you can see after finishing a song
-* **ScreenLoad.xml** The loading Screen when starting the game
-* ScreenMain.xml The main menu
-* ScreenNames.xml The player selection menu after selecting a song
-* ScreenParty.xml The screen when selecting party mode in the main menu
-* ScreenProfiles.xml Profile selection in main menu
-* ScreenScore.xml The score screen after finishing a song
-* ScreenSing.xml What you actually see while singing
-* ScreenSong.xml Song selection menu
-* ScreenOptions.xml to ScreenOptionsVideoAdjustments.xml are quite self-explanatory and ScreenTest.xml is just a test file which you won't need.
+* **ScreenLoad.xml** - The loading Screen when starting the game
+* **ScreenMain.xml** - The main menu
+* **ScreenNames.xml** - The player selection menu after selecting a song
+* **ScreenParty.xml** - The screen when selecting party mode in the main menu
+* **ScreenProfiles.xml** - Profile selection in main menu
+* **ScreenScore.xml** - The score screen after finishing a song
+* **ScreenSing.xml** - What you actually see while singing
+* **ScreenSong.xml** - Song selection menu
+* **ScreenOptions.xml - ScreenOptionsVideoAdjustments.xml** - various option screens
+* **ScreenTest.xml** - a test file which you won't need.
 
 These files contain data for position, size and color of all objects in the game. To assign new positions simply change the `<X>, <Y>, <W> and <H>` values. Color can be changed by renaming the value of Color `<ColorName>` of an object to the name of another color in Standard.xml. Additionally you are able to change fonts by changing the values of `<Font>` and `<Style>`.
 
