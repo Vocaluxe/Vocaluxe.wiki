@@ -1,8 +1,8 @@
 # Control Vocaluxe with smartphone or tablet
 ### This is the smartphone control for vocaluxe. You can easily open it in many common web browser apps. But you have to do three little steps first to get it running.
 
+![vocaluxe-2024-12-smartphone-control](https://github.com/Vocaluxe/Vocaluxe/assets/63517874/51a4a606-fcbc-44a6-ac74-a9c88de2ce70)
 
-![vocaluxe-smartphone-control](https://github.com/Vocaluxe/Vocaluxe/assets/63517874/f7be31e4-28c2-4245-8f12-da9ec99eb1db)
 
 # Step 1: Enable Server
 
