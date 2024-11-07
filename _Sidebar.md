@@ -12,6 +12,7 @@
 * 🎮 [Steuerung](https://github.com/Vocaluxe/Vocaluxe/wiki/Steuerung)
 
 ## For Developers
+* 📄 [Game Design Document](https://docs.google.com/document/d/1mNn92ezVH63pVVJoIqN1hjmWTX0L_jLb6bPYtGTl8EQ/edit?usp=sharing)
 * 📋 [Roadmap & Backlog](https://github.com/orgs/Vocaluxe/projects/1)
 * 🎯 [Milestones](https://github.com/Vocaluxe/Vocaluxe/milestones)
 * ⌨️ [Command Line Parameters](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
