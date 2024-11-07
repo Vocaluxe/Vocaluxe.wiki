@@ -43,6 +43,11 @@ As you can see, the sky is the limit. Make it *your* game!
 * 🎵 [USDB.animux.de](http://usdb.animux.de/) (Song-DataBase, only txt files, bear copyright law in mind)
 * 🎞️ [youtube.com/@OpenMusicGamesOfficial](https://www.youtube.com/@OpenMusicGamesOfficial) (Shared channel for all singing games - trailers, video tutorials and more) _in progess_
 
-# Source Code
+# For Developers
+### Source code
 * Git repository: <a href="https://github.com/Vocaluxe/Vocaluxe" target="_blank">https://github.com/Vocaluxe/Vocaluxe</a>
 * Vocaluxe on Sourceforge (binaries): <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">http://sourceforge.net/projects/vocaluxe/</a>
+### Project
+* 📄 [Game Design Document](https://docs.google.com/document/d/1mNn92ezVH63pVVJoIqN1hjmWTX0L_jLb6bPYtGTl8EQ/edit?tab=t.0#heading=h.5p8a2hpxbech)
+* 🎯 [Milestones](https://github.com/Vocaluxe/Vocaluxe/milestones)
+* 📋 [Roadmap & Backlog (only for organization members)](https://github.com/orgs/Vocaluxe/projects/1)
