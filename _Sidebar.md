@@ -13,6 +13,7 @@
 
 ## For Developers
 * 📋 [Roadmap & Backlog](https://github.com/orgs/Vocaluxe/projects/1)
+* 🎯 [Milestones](https://github.com/Vocaluxe/Vocaluxe/milestones)
 * ⌨️ [Command Line Parameters](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
 * 🔧 [Build Vocaluxe (Windows)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Windows))
 * 🔧 [Build Vocaluxe (Linux)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Linux))
