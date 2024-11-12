@@ -1,5 +1,5 @@
 ## 12 Years Vocaluxe! Thx!
-Here we wanna **thank and list all the people that made Vocaluxe possible** in the last 12 years up till now.
+Thanks **to all the people that made Vocaluxe possible** in the last 12 years up till now.
 
 Big ups for your time and open source spirit! Keep contributing or re-join and make the world sing!
 
@@ -90,16 +90,17 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### Localization
 #### Localization Supervisor
 #### Translation
-- Asturian: Puxarra
-- Czech: fri
-- Dutch: thijsblaauw, DeMarin
-- French: pinky007, javafrog
-- Hungarian: warez, skyli
-- Italian: giuseppep, LFactory, yogotosleepnow 
-- Portuguese: 2borG, xventil 
-- Spanish: Pantero03, RubenDjOn, TeLiX, karv
-- Swedish: u28151, Jiiniasu
-- Turkish: spirax, Swertyy 
+- Asturian:
+- Czech:
+- Dutch:
+- French:
+- Hungarian:
+- Italian:
+- Portuguese: 
+- Spanish:
+- Swedish:
+- Turkish:
+- German 
 
 ## Open Music Games Team (2023-today)
 
