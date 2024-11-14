@@ -48,6 +48,6 @@ As you can see, the sky is the limit. Make it *your* game!
 * Git repository: <a href="https://github.com/Vocaluxe/Vocaluxe" target="_blank">https://github.com/Vocaluxe/Vocaluxe</a>
 * Vocaluxe on Sourceforge (binaries): <a href="http://sourceforge.net/projects/vocaluxe/" target="_blank">http://sourceforge.net/projects/vocaluxe/</a>
 ### Project
-* 📄 [Game Design Document](https://docs.google.com/document/d/1mNn92ezVH63pVVJoIqN1hjmWTX0L_jLb6bPYtGTl8EQ/edit?tab=t.0#heading=h.5p8a2hpxbech)
+* 📄 [Game Design Document](https://github.com/Vocaluxe/Vocaluxe/blob/develop/Vocaluxe/Doc/GameDesignDocumentVocaluxe.md)
 * 🎯 [Milestones](https://github.com/Vocaluxe/Vocaluxe/milestones)
 * 📋 [Roadmap & Backlog (only for organization members)](https://github.com/orgs/Vocaluxe/projects/1)
