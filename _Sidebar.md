@@ -12,9 +12,9 @@
 * 🎮 [Steuerung](https://github.com/Vocaluxe/Vocaluxe/wiki/Steuerung)
 
 ## For Developers
-* 📄 [Game Design Document / public](https://docs.google.com/document/d/1mNn92ezVH63pVVJoIqN1hjmWTX0L_jLb6bPYtGTl8EQ/edit?usp=sharing)
+* 📄 [Game Design Document](https://github.com/Vocaluxe/Vocaluxe/blob/develop/Vocaluxe/Doc/GameDesignDocumentVocaluxe.md)
+* 🎯 [Milestones](https://github.com/Vocaluxe/Vocaluxe/milestones)
 * 📋 [Roadmap & Backlog / only members](https://github.com/orgs/Vocaluxe/projects/1)
-* 🎯 [Milestones / public](https://github.com/Vocaluxe/Vocaluxe/milestones)
 * ⌨️ [Command Line Parameters](https://github.com/Vocaluxe/Vocaluxe/wiki/Command-line-parameters)
 * 🔧 [Build Vocaluxe (Windows)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Windows))
 * 🔧 [Build Vocaluxe (Linux)](https://github.com/Vocaluxe/Vocaluxe/wiki/HowTo:-Build-Vocaluxe-(Linux))
