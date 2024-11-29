@@ -38,10 +38,12 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 * Darkice
 
 #### Programmer
+* [Rap-Voca](https://github.com/Rap-Voca) (2024-today)
+* [GRaff844](https://github.com/GRaff844) (2024-today)
 * Stefan1200 (2020-2022)
 * Stephan Sundermann (2012-2014)
 * GaryCXJk (2020-2021)
-* Damien Laguerre (2024-today)
+* Damien Laguerre (2024)
 
 #### QA Programmer
 
@@ -53,9 +55,6 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 #### UI Artist/Graphics
 * [Marwin](https://github.com/marwin89) (2023-today)
 * Jiiniasu (2016-2020)
-* Markus Bohning (2012)
-* Mesand (2012)
-* Babene03 (2012)
 
 #### Menu/HUD Graphics
 
@@ -125,21 +124,16 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 
 ***
 ### ❔ Customer/Technical Support
-Stefan1200
-...
 
 ***
 ### 💪🏻 Human Ressources
-in progress
 
 ## ❤️ Donation & Sponsoring
 
-Dear players show the teams your love and [become a sponsor](https://www.open-music-games.org/community/be-part-of-us#become-a-sponsor). This helps boosting the developement and maintainence. It's just two clicks. Even small bucks can do a lot.
+Dear players show the teams your love and [become a sponsor](https://www.open-music-games.org/community/be-part-of-us#become-a-sponsor). This helps boosting the developement and maintainence.
 
 ## ℹ️ Hints
 
 Please mind that this overview is still in progress. There are many vacancies cause the tasks weren't done yet. Some jobs were done by the same persons.
 
 Project leaders or managers maintain the credits reguarly. Please talk with them if you want to add something.
-
-There are two teams contributing. The Vocaluxe core team for game developement and since 2024 the Open Music Games team, that does all the work around the game like press relations etc.
