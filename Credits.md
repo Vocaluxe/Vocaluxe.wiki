@@ -44,6 +44,9 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 * Stephan Sundermann (2012-2014)
 * GaryCXJk (2020-2021)
 * Damien Laguerre (2024)
+* Markus Bohning (2012)
+* Mesand (2012)
+* Babene03 (2012)
 
 #### QA Programmer
 
